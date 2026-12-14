@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markup vs margin, and the 15% buffer: how to quote freelance work in 2026</title>
+<meta name="description" content="A 30% markup is a 23.1% margin, and one six-hour favor takes a 30% quote down to 20.5%. How to build a quote in four layers, what the buffer is for, and the 2026 late-payment rules that make an invoice collectable.">
+<meta name="author" content="Yunseo">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Markup vs margin, and the 15% buffer: how to quote freelance work in 2026">
+<meta property="og:description" content="A 30% markup is a 23.1% margin, and one six-hour favor takes a 30% quote down to 20.5%. How to build a quote in four layers, what the buffer is for, and the 2026 late-payment rules that make an invoice collectable.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --ink:#101828; --ink-2:#344054; --muted:#667085; --line:#E4E7EC;
+  --mint:#1E8A5F; --mint-ink:#0F5138; --mint-pale:#EDF8F2; --rust:#C4562F;
+  --paper:#FFFFFF; --wash:#F9FAFB;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:18px;line-height:1.68;-webkit-font-smoothing:antialiased}
+::selection{background:#CFF3E2}
+a{color:var(--mint-ink);text-decoration:underline;text-decoration-thickness:1px;
+  text-underline-offset:2px}
+a:hover{color:var(--mint)}
+a:focus-visible,summary:focus-visible{outline:3px solid #8FB7FF;outline-offset:3px;border-radius:4px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.bar{border-bottom:1px solid var(--line);background:var(--paper)}
+.bar-in{max-width:760px;margin:0 auto;padding:14px 22px;display:flex;gap:14px;
+  align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:750;color:var(--ink);text-decoration:none;letter-spacing:-.01em;font-size:15px}
+.brand span{color:var(--mint)}
+.bar .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+main{padding:44px 0 24px}
+h1{font-size:clamp(30px,5.2vw,46px);line-height:1.1;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.standfirst{font-size:clamp(17px,2.1vw,20px);color:var(--ink-2);margin:0 0 26px;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--muted);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:0 0 34px}
+.meta strong{color:var(--ink-2);font-weight:650}
+h2{font-size:clamp(23px,3.3vw,30px);line-height:1.2;letter-spacing:-.02em;margin:52px 0 12px;font-weight:780}
+h3{font-size:19px;line-height:1.3;margin:34px 0 8px;font-weight:720}
+p{margin:0 0 18px}
+ul,ol{margin:0 0 20px;padding-left:24px}
+li{margin:0 0 8px}
+strong{font-weight:680}
+hr{border:none;border-top:1px solid var(--line);margin:40px 0}
+blockquote{margin:26px 0;padding:2px 0 2px 20px;border-left:3px solid var(--mint);
+  color:var(--ink-2);font-size:17.5px}
+blockquote p{margin:0 0 10px}
+code{font-family:var(--mono);font-size:.9em;background:var(--wash);padding:1px 5px;border-radius:4px}
+/* contents */
+nav.toc{background:var(--wash);border:1px solid var(--line);border-radius:14px;padding:18px 22px 8px;margin:0 0 40px}
+nav.toc p{margin:0 0 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+nav.toc ol{margin:0;padding-left:20px;font-size:15.5px}
+nav.toc li{margin:0 0 6px}
+nav.toc a{text-decoration:none;color:var(--ink-2)}
+nav.toc a:hover{color:var(--mint);text-decoration:underline}
+/* figures */
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:var(--wash)}
+figcaption{font-size:14.5px;color:var(--muted);margin-top:10px;line-height:1.5}
+/* tables */
+.tw{overflow-x:auto;margin:22px 0 26px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.45;min-width:520px}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--wash);font-weight:700;font-size:14px;letter-spacing:.01em;color:var(--ink-2);
+  border-bottom:1px solid #D0D5DD;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:nth-child(even) td{background:#FCFCFD}
+td:first-child{color:var(--ink)}
+/* CTA */
+.cta{margin:36px 0;border:1px solid #BFE6D4;background:var(--mint-pale);border-radius:16px;padding:24px 26px}
+.cta .kicker{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);font-weight:700}
+.cta h3{margin:0 0 8px;font-size:20px}
+.cta h3 a{color:var(--ink);text-decoration:none;border-bottom:2px solid #9FDDC3}
+.cta p{margin:0 0 14px;font-size:16px;color:var(--ink-2)}
+.cta .btn{display:inline-block;background:var(--mint-ink);color:#fff;text-decoration:none;
+  font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px}
+.cta .btn:hover{background:#0B3D2A;color:#fff}
+.cta .note{margin:12px 0 0;font-size:13px;color:var(--muted)}
+/* footer */
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 60px;font-size:14px;color:var(--muted)}
+footer p{margin:0 0 8px}
+@media (max-width:640px){
+  body{font-size:17px}
+  main{padding-top:30px}
+  .cta{padding:20px}
+  table{font-size:14.5px}
+  th,td{padding:9px 11px}
+}
+@media print{
+  header.bar,nav.toc,.cta .btn{display:none}
+  body{font-size:11pt;line-height:1.5}
+  main{padding:0}
+  a{color:#000;text-decoration:none}
+  .tw{overflow:visible;border:1px solid #999}
+  table{min-width:0}
+  h2{page-break-after:avoid}
+  figure,table{page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="index.html">Yunseo <span>·</span> tools for one-person businesses</a>
+    <span class="kicker">Article</span>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <p class="kicker" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#667085;margin:0 0 14px">
+      Fees &amp; pricing · updated 14 December 2026
+    </p>
+    <h1>Markup vs margin, and the 15% buffer: how to quote freelance work in 2026</h1>
+    <p class="standfirst">A 30% markup is a 23.1% margin, and one six-hour favor takes a 30% quote down to 20.5%. How to build a quote in four layers, what the buffer is for, and the 2026 late-payment rules that make an invoice collectable.</p>
+    <div class="meta">
+      <span>By <strong>Yunseo</strong></span>
+      <span>12 min read</span>
+      <span>Figures checked 14 December 2026</span>
+    </div>
+    <nav class="toc" aria-label="Contents">
+<p>In this article</p>
+<ol><li><a href="#the-30-second-answer">The 30-second answer</a></li><li><a href="#markup-margin-and-the-482-72">Markup, margin, and the $482.72</a></li><li><a href="#build-the-quote-in-four-layers">Build the quote in four layers</a></li><li><a href="#the-buffer-is-a-line-item-not-a-hope">The buffer is a line item, not a hope</a></li><li><a href="#what-one-small-favor-costs">What one small favor costs</a></li><li><a href="#five-clauses-that-stop-the-creep">Five clauses that stop the creep</a></li><li><a href="#getting-paid-in-2026-the-numbers-behind-net-30">Getting paid in 2026: the numbers behind "net 30"</a></li><li><a href="#what-this-does-not-do">What this does not do</a></li><li><a href="#faq">FAQ</a></li><li><a href="#sources-checked-14-december-2026">Sources, checked 14 December 2026</a></li></ol>
+</nav>
+
+<p>Ask ten freelancers how they price a project and nine describe a version of "I worked out what it costs me, then added something." The something is the problem. Addition and division are not the same operation, and the gap between them is the fee you quietly pay yourself out of.</p>
+<p>This is the arithmetic of a quote that survives contact with a client: four layers, two formulas, and the five clauses that decide whether the number you agreed is the number you get. If you sell products rather than hours, the same argument applies to platform fees — <a href="01-etsy-shopify-real-profit-guide.html">what you actually keep from an Etsy or Shopify sale</a>.</p>
+<h2 id="the-30-second-answer">The 30-second answer</h2>
+<ul>
+<li><strong>A 30% markup is a 23.1% margin.</strong> On a realistic quote below, that is <strong>$482.72</strong> of money you never see — 9% of the total — for a phrase most people use interchangeably.</li>
+<li><strong>Margin is calculated on the price</strong>: price = cost ÷ (1 − margin). Markup is calculated on the cost: price = cost × (1 + markup).</li>
+<li><strong>A scope buffer is not padding.</strong> It is the priced hours you already know you will spend, printed as a line the client can read. A 15% buffer on 38 hours is <strong>5.7 hours</strong>.</li>
+<li><strong>One six-hour "small favor"</strong> on a $5,363.57 project takes the margin from 30% to <strong>20.5%</strong> and the effective rate from $122.74 to <strong>$107.92 an hour</strong>. Nobody invoiced anyone for that $728.57.</li>
+<li><strong>In the EU, late payment interest is automatic</strong> — no reminder needed — and in the second half of 2026 the statutory rate is 10.52% in Germany, 12.40% in France, 10.15% in the Netherlands. In the US, none of that exists unless your contract says so.</li>
+</ul>
+<figure>
+<img src="images/02-markup-margin-and-the-six-hour-favor.png" alt="Markup and margin move apart as the number grows; and every unbilled hour comes straight out of the margin." width="1792" height="896" loading="lazy" decoding="async">
+<figcaption>Markup and margin move apart as the number grows; and every unbilled hour comes straight out of the margin.</figcaption>
+</figure>
+<h2 id="markup-margin-and-the-482-72">Markup, margin, and the $482.72</h2>
+<p>Three numbers go into every project:</p>
+<ul>
+<li><strong>Cost</strong> — what the work costs you to deliver, including your own time at your own rate.</li>
+<li><strong>Price</strong> — what the client pays.</li>
+<li><strong>Profit</strong> — price minus cost.</li>
+</ul>
+<p>Two words are then used for the relationship between them, and they are not the same ratio:</p>
+<ul>
+<li><strong>Markup</strong> = profit ÷ cost.</li>
+<li><strong>Margin</strong> = profit ÷ price.</li>
+</ul>
+<p>Convert one to the other:</p>
+<blockquote>
+<p>margin = markup ÷ (1 + markup)<br />
+markup = margin ÷ (1 − margin)</p>
+</blockquote>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>If you add this markup</th>
+<th>…your margin on the price is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10%</td>
+<td>9.1%</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>16.7%</td>
+</tr>
+<tr>
+<td>30%</td>
+<td>23.1%</td>
+</tr>
+<tr>
+<td>40%</td>
+<td>28.6%</td>
+</tr>
+<tr>
+<td>50%</td>
+<td>33.3%</td>
+</tr>
+<tr>
+<td>75%</td>
+<td>42.9%</td>
+</tr>
+<tr>
+<td>100%</td>
+<td>50.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two things follow, and both cost money.</p>
+<p>First, <strong>the gap widens as the number grows</strong>. At 10% they are nearly identical. At 50% markup the margin is 33.3%: a third of the price, not half. Sellers, agencies and freelancers all tend to talk in markup and budget in margin.</p>
+<p>Second, <strong>the two ratios look identical on any single line of your books</strong>, which is why the mistake survives an accountant. The only place it becomes visible is a project where the cost estimate was wrong, and by then the price is agreed.</p>
+<p>On the worked example below, the cost base is <strong>$3,754.50</strong>. At a 30% margin the price is <strong>$5,363.57</strong>. At a 30% markup it would be <strong>$4,880.85</strong> — a margin of 23.1%, and <strong>$482.72</strong> less in your pocket for the same eight days of work.</p>
+<h2 id="build-the-quote-in-four-layers">Build the quote in four layers</h2>
+<p>The order matters. Most quotes fail at layer three, because layers three and four are invisible in the final document.</p>
+<h3 id="layer-1-scope-deliverables-not-activities">Layer 1 — Scope: deliverables, not activities</h3>
+<p>Write what the client receives: "Five pages designed, mobile and desktop", not "design work". A deliverable has a noun you can point at, and each one gets its own line with its own hours.</p>
+<h3 id="layer-2-hours-your-honest-estimate-your-rate">Layer 2 — Hours: your honest estimate × your rate</h3>
+<p>Estimate focused work, not calendar time. If it takes you six focused hours, write 6 — not "about a day and a half", which silently includes email, coffee and a call.</p>
+<h3 id="layer-3-buffer-the-hours-you-always-end-up-eating">Layer 3 — Buffer: the hours you always end up eating</h3>
+<p>Multiply the hours by a buffer percentage and add it as <strong>its own line</strong>, priced. This is the entire trick. A buffer that lives in your head is a discount; a buffer printed on the quote is revenue, and it also tells the client, without confrontation, that the estimate is an estimate.</p>
+<h3 id="layer-4-margin-on-the-price-not-on-the-cost">Layer 4 — Margin: on the price, not on the cost</h3>
+<p>Divide the subtotal by (1 − margin). Everything above — labor, buffer, pass-through costs — is cost. The margin is what the business keeps, and it has to be expressed as a share of the price to mean anything.</p>
+<p>Here is the same quote the generator opens with, at <strong>$85/hour, a 15% buffer and a 30% target margin</strong>:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Hours</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Discovery and page structure</td>
+<td>6</td>
+<td>$510.00</td>
+</tr>
+<tr>
+<td>Design — five pages, mobile and desktop</td>
+<td>14</td>
+<td>$1,190.00</td>
+</tr>
+<tr>
+<td>Build and launch</td>
+<td>18</td>
+<td>$1,530.00</td>
+</tr>
+<tr>
+<td>Direct costs (stock images, plugins, licenses)</td>
+<td>—</td>
+<td>$40.00</td>
+</tr>
+<tr>
+<td>Labor subtotal</td>
+<td>38</td>
+<td>$3,230.00</td>
+</tr>
+<tr>
+<td>Scope buffer, 15% of time</td>
+<td>5.7</td>
+<td>$484.50</td>
+</tr>
+<tr>
+<td><strong>Cost subtotal</strong></td>
+<td><strong>43.7</strong></td>
+<td><strong>$3,754.50</strong></td>
+</tr>
+<tr>
+<td>Margin, 30% of the price</td>
+<td>—</td>
+<td>$1,609.07</td>
+</tr>
+<tr>
+<td><strong>Quote total</strong></td>
+<td>—</td>
+<td><strong>$5,363.57</strong></td>
+</tr>
+<tr>
+<td>Deposit, 50% before work starts</td>
+<td>—</td>
+<td>$2,681.79</td>
+</tr>
+<tr>
+<td>Balance on delivery</td>
+<td>—</td>
+<td>$2,681.78</td>
+</tr>
+<tr>
+<td>Effort</td>
+<td>43.7 billable hours</td>
+<td>8 working days</td>
+</tr>
+</tbody>
+</table></div>
+<p>The effective rate at the end of that table — <strong>$122.74 an hour</strong> — is the only hourly number that means anything. It is the quote divided by every billable hour, including the buffered ones.</p>
+<p>Note what the buffer does to the rate: without it, the same $5,363.57 over 38 hours would be $141.15 an hour, and it would never be delivered over 38 hours.</p>
+<h2 id="the-buffer-is-a-line-item-not-a-hope">The buffer is a line item, not a hope</h2>
+<p>A buffer has a job: absorb the estimate being wrong in the direction it always is. It is not a negotiating cushion and it is not dishonest padding. Two rules keep it honest:</p>
+<p><strong>Price it in hours, at the same rate.</strong> "Contingency — 5.7 hours — $484.50" is legible. A 15% figure buried inside a day rate is not, and when the client asks for a discount you will not know what you are giving away.</p>
+<p><strong>Say what it covers.</strong> One sentence in the quote: <em>"Contingency covers work arising from the brief as written — additional pages, a second platform, or a change of direction. It is billed once, whether or not it is used."</em> That sentence converts an argument later into a fact now.</p>
+<p>How big? Fifteen percent is a defensible default for work you have done before. If you have ten past projects, the better number is the 80th percentile of your overruns: sort them from smallest to largest and take the eighth of the ten. If your worst overruns are structural — brand-new technology, an approval committee, a client who has never bought this service — the number is closer to 25%, and it belongs in the scope conversation, not in your evening.</p>
+<h2 id="what-one-small-favor-costs">What one small favor costs</h2>
+<p>Scope creep is rarely a request. It is a sequence of reasonable sentences: three more pages, one more revision round, "can we also add the email template", "the team wants to see a second direction".</p>
+<p>The cost is easy to compute, and it is bigger than the hours suggest. On the quote above, every unbilled hour that gets added does three things: it adds cost, it lowers the margin on a fixed price, and it lowers your effective rate.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Unbilled hours added</th>
+<th>Extra cost</th>
+<th>Margin on the agreed price</th>
+<th>Effective rate</th>
+<th>Price that would have held 30%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>$0</td>
+<td>30.0%</td>
+<td>$122.74</td>
+<td>$5,363.57</td>
+</tr>
+<tr>
+<td>3</td>
+<td>$255</td>
+<td>25.2%</td>
+<td>$114.85</td>
+<td>$5,727.86</td>
+</tr>
+<tr>
+<td>6</td>
+<td>$510</td>
+<td>20.5%</td>
+<td>$107.92</td>
+<td>$6,092.14</td>
+</tr>
+<tr>
+<td>9</td>
+<td>$765</td>
+<td>15.7%</td>
+<td>$101.78</td>
+<td>$6,456.43</td>
+</tr>
+<tr>
+<td>12</td>
+<td>$1,020</td>
+<td>11.0%</td>
+<td>$96.29</td>
+<td>$6,820.71</td>
+</tr>
+<tr>
+<td>15</td>
+<td>$1,275</td>
+<td>6.2%</td>
+<td>$91.37</td>
+<td>$7,185.00</td>
+</tr>
+<tr>
+<td>21</td>
+<td>$1,785</td>
+<td>-3.3%</td>
+<td>$82.90</td>
+<td>$7,913.57</td>
+</tr>
+</tbody>
+</table></div>
+<p>The six-hour row is the one to remember. Six hours is a day and a half of focused work, which is exactly what a client thinks of as "small". It does not cost you $510. It costs you <strong>$728.57</strong> of revenue you should have billed, and it turns a healthy project into one you will remember as tiring without being able to say why.</p>
+<p>The 21-hour row is that project after a handful more requests of the same size. It is now being delivered at a loss, at $82.90 an hour, by someone who will describe it as "a difficult client" rather than an unpriced change.</p>
+<h2 id="five-clauses-that-stop-the-creep">Five clauses that stop the creep</h2>
+<p>The buffer protects against your estimate being wrong. These protect against the brief changing. Each is one line, and none of them needs a lawyer to draft — though all of them need to be in writing before work starts.</p>
+<ol>
+<li><strong>Revision count, per deliverable.</strong> <em>"Two rounds of revision per deliverable; further rounds are billed at $85/hour."</em> Without a number, "a couple of tweaks" is unlimited.</li>
+<li><strong>A change-order sentence.</strong> <em>"Work outside the scope in this quote is estimated separately and starts only after written approval."</em> This is the clause you will actually use, in week three, in an email — and it only works if it was agreed in week one.</li>
+<li><strong>A kill fee.</strong> <em>"If the project is canceled, work completed to date is billed at the rates above, plus 25% of the remaining fee."</em> Cancellation is the most common way a freelancer loses a month to a project that no longer exists.</li>
+<li><strong>An expiry date.</strong> <em>"This quote is valid for 30 days."</em> It closes the gap between the price you calculated and the price they remember six weeks later.</li>
+<li><strong>Payment terms, in days, with a consequence.</strong> <em>"50% on acceptance, balance within 14 days of delivery. Overdue amounts carry interest at 1.5% per month."</em> A due date without a consequence is a wish.</li>
+</ol>
+<p>Five clauses, one page, signed by both sides. It will not survive a determined litigant; it will prevent most of the conversations that make freelancers stop quoting properly.</p>
+<h2 id="getting-paid-in-2026-the-numbers-behind-net-30">Getting paid in 2026: the numbers behind "net 30"</h2>
+<p>Terms are where the quote stops being arithmetic and starts being law. The difference between jurisdictions is large enough to change what you write.</p>
+<p><strong>The EU.</strong> Directive 2011/7/EU on late payment in commercial transactions gives a business a <strong>statutory right to interest from the day after the due date, automatically, without a reminder</strong>. If no payment period is agreed, interest starts <strong>30 days after the invoice or the delivery</strong>. Business-to-business terms cannot exceed <strong>60 days</strong> unless expressly agreed and not grossly unfair. On top of interest, the creditor can claim a flat <strong>€40</strong> per late invoice for recovery costs.</p>
+<p>The statutory rate is set nationally — at least 8 percentage points above the ECB reference rate. For <strong>1 July to 31 December 2026</strong>:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Country</th>
+<th>Statutory late-payment rate</th>
+<th>Interest on $5,363.57, 30 days late</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Germany</td>
+<td>10.52%</td>
+<td>$46.38</td>
+</tr>
+<tr>
+<td>France</td>
+<td>12.40%</td>
+<td>$54.66</td>
+</tr>
+<tr>
+<td>Netherlands</td>
+<td>10.15%</td>
+<td>$44.75</td>
+</tr>
+<tr>
+<td>Spain</td>
+<td>10.40%</td>
+<td>$45.85</td>
+</tr>
+<tr>
+<td>Ireland</td>
+<td>10.40%</td>
+<td>$45.85</td>
+</tr>
+<tr>
+<td>Sweden</td>
+<td>10.00%</td>
+<td>$44.08</td>
+</tr>
+<tr>
+<td>Hungary</td>
+<td>14.00%</td>
+<td>$61.72</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The UK.</strong> Late Payment of Commercial Debts (Interest) Act 1998: <strong>8% above the Bank of England base rate</strong>, plus fixed compensation of <strong>£40, £70 or £100</strong> depending on the size of the debt, claimable without a reminder.</p>
+<p><strong>The US.</strong> There is <strong>no federal statutory rate for late payment between two private businesses</strong>. Federal agencies are covered by the Prompt Payment Act — pay within 30 days, with interest at the Treasury rate, <strong>4.75% for July to December 2026</strong> — and state prompt-payment laws mostly bind public bodies and specific trades. Between two companies, the rate is the one in your contract, bounded by state law. If your contract is silent, you are relying on leverage and a court.</p>
+<p><strong>What to write, wherever you are.</strong> One clause, two halves: <em>"Invoices are due within 14 days. Overdue amounts carry interest at 1.5% per month (18% a year) or the maximum rate permitted by law, whichever is lower, together with reasonable recovery costs."</em> In the US that clause is the only rate you have. In the EU and UK the statute gives you a rate anyway — so check it before you agree to anything lower.</p>
+<p>And the deposit is not a formality: <strong>50% of $5,363.57 is $2,681.79</strong> — your $40 of direct costs plus about 31 hours of your own time, paid before you have delivered anything. A project that starts without one is a project you are financing.</p>
+<h2 id="what-this-does-not-do">What this does not do</h2>
+<ul>
+<li><strong>It is not legal advice.</strong> The clause wording above is plain-language starting material for small projects. On anything large, unusual, or with a company that has a legal department, have a lawyer read the contract.</li>
+<li><strong>It does not set your rate.</strong> $85/hour is an illustrative input. Your rate is a business decision — cost of living, utilization, demand, and what the market will bear.</li>
+<li><strong>It does not convert currencies.</strong> Quote in one, get paid in it.</li>
+<li><strong>It cannot see your estimate.</strong> A buffer absorbs ordinary error. It does not rescue a scope you did not understand; that is a conversation with the client, not a percentage.</li>
+</ul>
+<div class="cta">
+<p class="kicker">Free tool</p>
+<h3><a href="https://5257877898860.gumroad.com/l/freelance-scope-quote-generator">Freelance Scope &amp; Quote Generator</a></h3>
+<p>Deliverables, hours, buffer and margin in; a client-ready quote and a one-page contract summary out. Copy as text, print as two pages, no sign-up and no network calls.</p>
+<p><a class="btn" href="https://5257877898860.gumroad.com/l/freelance-scope-quote-generator">Open the generator</a></p>
+<p class="note">Free · one HTML file · no account, no network calls</p>
+</div>
+
+<h2 id="faq">FAQ</h2>
+<p><strong>Is a 30% margin the same as a 30% markup?</strong>
+No. A 30% markup on $3,754.50 gives $4,880.85, which is a 23.1% margin. A 30% margin gives $5,363.57. The difference on that quote is $482.72.</p>
+<p><strong>What should a scope buffer be?</strong>
+15% of estimated hours is a reasonable default for familiar work. With your own history, use the 80th percentile of past overruns. For unfamiliar technology, new stakeholders or approval committees, 25% is not pessimistic.</p>
+<p><strong>Won't a buffer make me uncompetitive?</strong>
+It makes the number larger and the delivery date more honest. Clients compare totals, and a total that includes the contingency is the one you can actually deliver for — the alternative is a lower number followed by a difficult conversation.</p>
+<p><strong>Should I show the buffer to the client?</strong>
+Yes, as a priced line with a one-sentence explanation. Hidden padding is discovered during a discount negotiation; a printed contingency is a professional practice that most clients have already seen from agencies.</p>
+<p><strong>What if the client refuses the deposit?</strong>
+Then the cash-flow risk is theirs to fix, not yours to absorb. A smaller first milestone — 30% instead of 50% — is a reasonable compromise. Starting at zero is not.</p>
+<p><strong>Do I need a contract for a small project?</strong>
+You need a written scope, a price, a payment date and a revision limit. That is a one-page contract, and it takes four minutes if the quote already contains the lines.</p>
+<h2 id="sources-checked-14-december-2026">Sources, checked 14 December 2026</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EU late payment rules, terms and €40 compensation</td>
+<td><a href="https://europa.eu/youreurope/business/finance-and-tax/making-receiving-payments/late-payment/index_en.htm">Your Europe: Late payment — interest, penalties and compensation</a></td>
+</tr>
+<tr>
+<td>Directive 2011/7/EU, 8 points above the ECB rate</td>
+<td><a href="https://single-market-economy.ec.europa.eu/smes/challenges-and-resilience/late-payment_en">European Commission: Late payment</a></td>
+</tr>
+<tr>
+<td>UK 8% + base rate, £40/£70/£100 compensation</td>
+<td><a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery">GOV.UK: Late commercial payments — charging interest and debt recovery</a></td>
+</tr>
+<tr>
+<td>US federal Prompt Payment Act</td>
+<td><a href="https://www.acquisition.gov/far/52.232-25">Acquisition.gov: FAR 52.232-25 Prompt Payment</a></td>
+</tr>
+<tr>
+<td>US federal Prompt Payment rate, Jul–Dec 2026</td>
+<td><a href="https://fiscal.treasury.gov/payments-from-government/prompt-payment/rates">Bureau of the Fiscal Service: Prompt Payment interest rates</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The arithmetic in every table above — the margin conversion, the buffer, the effective rate and the late-interest figures — is computed by the same functions the generator runs, in whole cents, so the lines on a printed quote add up to its total.</p>
+<p><em>Written by Yunseo. The generator linked above is mine and it is free; there is no affiliate link on this page. The contract page it produces is a plain-language summary for small projects, not legal advice.</em></p>
+    <footer>
+      <p><strong style="color:#101828">Yunseo</strong> writes and builds tools for one-person businesses.</p>
+      <p>Free calculators to go with these guides, and the desk gear shortlist, are on one page: <a href="https://yunseo-picks.netlify.app/">yunseo-picks.netlify.app</a>.</p>
+      <p>Rates and rules were read from the official pages linked above on 14 December 2026; they change, so check before you rely on them. Nothing here is legal, tax or accounting advice.</p>
+      <p>Tags: <span>freelance, pricing, quoting, scope-creep, contracts, small-business</span></p>
+    </footer>
+  </div>
+</main>
+</body>
+</html>

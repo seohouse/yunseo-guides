@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Everything on this site is meant to be indexed. Nothing is disallowed.
+Sitemap: https://yunseo-guides.netlify.app/sitemap.xml
