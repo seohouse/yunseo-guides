@@ -69,5 +69,6 @@ point at the Netlify host this was first published on.
 
 ## License
 
-No license file, all rights reserved by default. The charts were generated with Matplotlib
+Creative Commons Attribution 4.0 International (CC BY 4.0) — Copyright (c) 2026 Yunseo.
+See `LICENSE`. The charts were generated with Matplotlib
 from the same numbers the articles state.
